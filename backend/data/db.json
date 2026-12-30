@@ -1,0 +1,475 @@
+{
+  "users": [
+    {
+      "id": "mpdq7z49cuvs4",
+      "createdAt": "2026-05-20T07:14:30.921Z",
+      "name": "Postman Tester",
+      "email": "test_1779261270724@example.com",
+      "password": "$2a$10$IJhuoEFLsTAPiAS6ImZ4tucrT3YyCyqwQfVkkAPDSSeE1xMDnrYVG",
+      "monthlyBudget": 2000
+    },
+    {
+      "id": "mpdqf6zk0e8cn",
+      "createdAt": "2026-05-20T07:20:07.712Z",
+      "name": "Swara",
+      "email": "swarachaudhari01@gmail.com",
+      "password": "$2a$10$MFVGzL51iIdu2LrmknBapu.xBhe/Qwzwzqr98gl8SOuyB0MSjWag6",
+      "monthlyBudget": 2000
+    },
+    {
+      "id": "mpezqcxah7x43",
+      "createdAt": "2026-05-21T04:28:31.342Z",
+      "name": "test1",
+      "email": "test1@gmail.com",
+      "password": "$2a$10$lh43tx57UjZWj38vxRkSSuV8d1VAPCyV39u4oiGByP.KdDQ08se0O",
+      "monthlyBudget": 2000
+    },
+    {
+      "id": "mpf49ljzmpk46",
+      "createdAt": "2026-05-21T06:35:27.458Z",
+      "name": "home",
+      "email": "home@gmail.com",
+      "password": "$2a$10$i99NuVzd3DGGvxlmLY3oB.p1feHYawgmCdEgU0bCrcqaXGXETTF6G",
+      "monthlyBudget": 2000
+    }
+  ],
+  "transactions": [
+    {
+      "id": "mpdq7z8aq1f4p",
+      "createdAt": "2026-05-20T07:14:31.066Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Developer Stipend",
+      "amount": 2500,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-05-15T09:00:00Z"
+    },
+    {
+      "id": "mpdq7z8kfsirq",
+      "createdAt": "2026-05-20T07:14:31.076Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Sushi dinner",
+      "amount": 145.2,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-05-18T19:30:00Z"
+    },
+    {
+      "id": "mpdq7z8tnzsvi",
+      "createdAt": "2026-05-20T07:14:31.085Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Desk Organizer",
+      "amount": 85,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-05-19T14:00:00Z"
+    },
+    {
+      "id": "mpezr70ib8szm",
+      "createdAt": "2026-05-21T04:29:10.338Z",
+      "userId": "mpezqcxah7x43",
+      "title": "grocery",
+      "amount": 50,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-05-21T00:00:00.000Z"
+    },
+    {
+      "id": "mpf01hno82z4i",
+      "createdAt": "2026-05-21T04:37:10.692Z",
+      "userId": "mpezqcxah7x43",
+      "title": "SE fees",
+      "amount": 5000,
+      "type": "expense",
+      "category": "Education",
+      "date": "2026-05-14T00:00:00.000Z"
+    },
+    {
+      "id": "mpf0226wn5vum",
+      "createdAt": "2026-05-21T04:37:37.304Z",
+      "userId": "mpezqcxah7x43",
+      "title": "salary",
+      "amount": 20000,
+      "type": "income",
+      "category": "Food",
+      "date": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4b02qnvjnf",
+      "createdAt": "2026-05-21T06:36:32.930Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "food",
+      "amount": 1036,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4f55akois2",
+      "createdAt": "2026-05-21T06:39:46.126Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "grocery",
+      "amount": 834,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-06T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4gdubkr2qx",
+      "createdAt": "2026-05-21T06:40:44.051Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "nilam",
+      "amount": 2000,
+      "type": "expense",
+      "category": "Bills",
+      "date": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4hlhoondf8",
+      "createdAt": "2026-05-21T06:41:40.621Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "food",
+      "amount": 4764,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4ij0yjrev8",
+      "createdAt": "2026-05-21T06:42:24.082Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "milk and dahi",
+      "amount": 750,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-05T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4j51vcxxtk",
+      "createdAt": "2026-05-21T06:42:52.627Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "rice ",
+      "amount": 360,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4klytnap8n",
+      "createdAt": "2026-05-21T06:44:01.205Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "soap and agarbati",
+      "amount": 504,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4lphbk7tir",
+      "createdAt": "2026-05-21T06:44:52.415Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "medicine & food",
+      "amount": 767,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-09T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4mfby4kkjd",
+      "createdAt": "2026-05-21T06:45:25.918Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "fruits",
+      "amount": 580,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4uq4jelyuv",
+      "createdAt": "2026-05-21T06:51:53.156Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "med and bracelet",
+      "amount": 290,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4vsc0otuh3",
+      "createdAt": "2026-05-21T06:52:42.672Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "food dairy",
+      "amount": 695,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-11T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4wwo1shfwq",
+      "createdAt": "2026-05-21T06:53:34.945Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "tarapur",
+      "amount": 2275,
+      "type": "expense",
+      "category": "Travel",
+      "date": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4x8ralhos3",
+      "createdAt": "2026-05-21T06:53:50.614Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "chicken",
+      "amount": 370,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4y2e8pf2gk",
+      "createdAt": "2026-05-21T06:54:29.024Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "grocery",
+      "amount": 994,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-13T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4yofnnp843",
+      "createdAt": "2026-05-21T06:54:57.587Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "market",
+      "amount": 450,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4z6me6q2mh",
+      "createdAt": "2026-05-21T06:55:21.158Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "nilam adv",
+      "amount": 2000,
+      "type": "expense",
+      "category": "Bills",
+      "date": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "id": "mpf4zo77yrt3h",
+      "createdAt": "2026-05-21T06:55:43.939Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "flowers",
+      "amount": 90,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "id": "mpf5rx81us1cy",
+      "createdAt": "2026-05-21T07:17:42.001Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "half",
+      "amount": 12500,
+      "type": "income",
+      "category": "Food",
+      "date": "2026-05-21T00:00:00.000Z"
+    }
+  ],
+  "goals": [
+    {
+      "id": "mpdq7z9asmzy1",
+      "createdAt": "2026-05-20T07:14:31.102Z",
+      "userId": "mpdq7z49cuvs4",
+      "name": "Desk Setup Upgrade",
+      "targetAmount": 800,
+      "currentAmount": 300,
+      "category": "Shopping",
+      "deadline": "2026-09-30",
+      "completed": false,
+      "updatedAt": "2026-05-20T07:14:31.112Z"
+    },
+    {
+      "id": "mpezuzk51q1hd",
+      "createdAt": "2026-05-21T04:32:07.304Z",
+      "userId": "mpezqcxah7x43",
+      "name": "Laptop",
+      "targetAmount": 1200,
+      "currentAmount": 150,
+      "category": "Entertainment",
+      "deadline": "2026-06-12",
+      "completed": false,
+      "updatedAt": "2026-05-21T05:01:09.393Z"
+    }
+  ],
+  "challenges": [
+    {
+      "id": "mpdq7z9u6nq9d",
+      "createdAt": "2026-05-20T07:14:31.122Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Shopping Fast",
+      "description": "Buy absolutely no non-essential items (clothing, gadgets, accessories) for 7 days.",
+      "category": "Shopping",
+      "difficulty": "Hard",
+      "rewardXp": 400,
+      "targetDays": 7,
+      "currentProgress": 7,
+      "deadline": "2026-05-27T07:14:31.122Z",
+      "completed": true,
+      "updatedAt": "2026-05-20T07:14:31.136Z"
+    },
+    {
+      "id": "mpdq7z9yjig2w",
+      "createdAt": "2026-05-20T07:14:31.126Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Subscription Audit",
+      "description": "Review all active recurring subscriptions and cancel at least one unused membership.",
+      "category": "Bills",
+      "difficulty": "Easy",
+      "rewardXp": 150,
+      "targetDays": 1,
+      "currentProgress": 0,
+      "deadline": "2026-05-23T07:14:31.125Z",
+      "completed": false
+    },
+    {
+      "id": "mpdq7za0rdd3t",
+      "createdAt": "2026-05-20T07:14:31.128Z",
+      "userId": "mpdq7z49cuvs4",
+      "title": "Coffee Brew Master",
+      "description": "Brew your own coffee at home instead of visiting cafes for 5 consecutive days.",
+      "category": "Food",
+      "difficulty": "Easy",
+      "rewardXp": 120,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-25T07:14:31.127Z",
+      "completed": false
+    },
+    {
+      "id": "mpeztdkx8mko6",
+      "createdAt": "2026-05-21T04:30:52.161Z",
+      "userId": "mpezqcxah7x43",
+      "title": "Home Cooking Hero",
+      "description": "Prepare all your meals at home for the next 5 days. Limit restaurant visits to zero.",
+      "category": "Food",
+      "difficulty": "Medium",
+      "rewardXp": 250,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-28T04:30:52.160Z",
+      "completed": false
+    },
+    {
+      "id": "mpeztdlrqetgm",
+      "createdAt": "2026-05-21T04:30:52.191Z",
+      "userId": "mpezqcxah7x43",
+      "title": "Coffee Brew Master",
+      "description": "Brew your own coffee at home instead of visiting cafes for 5 consecutive days.",
+      "category": "Food",
+      "difficulty": "Easy",
+      "rewardXp": 120,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-26T04:30:52.180Z",
+      "completed": false
+    },
+    {
+      "id": "mpeztdm0rk2t7",
+      "createdAt": "2026-05-21T04:30:52.200Z",
+      "userId": "mpezqcxah7x43",
+      "title": "No-Spend Weekend",
+      "description": "Commit to spending $0 on non-essential needs on Saturday and Sunday.",
+      "category": "Other",
+      "difficulty": "Medium",
+      "rewardXp": 300,
+      "targetDays": 2,
+      "currentProgress": 0,
+      "deadline": "2026-05-24T04:30:52.199Z",
+      "completed": false
+    },
+    {
+      "id": "mpf0vv01v2poz",
+      "createdAt": "2026-05-21T05:00:47.665Z",
+      "userId": "mpezqcxah7x43",
+      "title": "Subscription Audit",
+      "description": "Review all active recurring subscriptions and cancel at least one unused membership.",
+      "category": "Bills",
+      "difficulty": "Easy",
+      "rewardXp": 150,
+      "targetDays": 1,
+      "currentProgress": 0,
+      "deadline": "2026-05-24T05:00:47.664Z",
+      "completed": false
+    },
+    {
+      "id": "mpf0vv11efxv3",
+      "createdAt": "2026-05-21T05:00:47.701Z",
+      "userId": "mpezqcxah7x43",
+      "title": "Financial Centering",
+      "description": "Log every single transaction immediately when they occur for 5 days straight.",
+      "category": "Other",
+      "difficulty": "Easy",
+      "rewardXp": 100,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-26T05:00:47.701Z",
+      "completed": false
+    },
+    {
+      "id": "mpf0vv144zf0d",
+      "createdAt": "2026-05-21T05:00:47.704Z",
+      "userId": "mpezqcxah7x43",
+      "title": "No-Spend Weekend",
+      "description": "Commit to spending $0 on non-essential needs on Saturday and Sunday.",
+      "category": "Other",
+      "difficulty": "Medium",
+      "rewardXp": 300,
+      "targetDays": 2,
+      "currentProgress": 0,
+      "deadline": "2026-05-24T05:00:47.703Z",
+      "completed": false
+    },
+    {
+      "id": "mpf534ui4quxo",
+      "createdAt": "2026-05-21T06:58:25.482Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "Financial Centering",
+      "description": "Log every single transaction immediately when they occur for 5 days straight.",
+      "category": "Other",
+      "difficulty": "Easy",
+      "rewardXp": 100,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-26T06:58:25.482Z",
+      "completed": false
+    },
+    {
+      "id": "mpf534ushjunj",
+      "createdAt": "2026-05-21T06:58:25.492Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "No-Spend Weekend",
+      "description": "Commit to spending $0 on non-essential needs on Saturday and Sunday.",
+      "category": "Other",
+      "difficulty": "Medium",
+      "rewardXp": 300,
+      "targetDays": 2,
+      "currentProgress": 0,
+      "deadline": "2026-05-24T06:58:25.492Z",
+      "completed": false
+    },
+    {
+      "id": "mpf534uv6pyws",
+      "createdAt": "2026-05-21T06:58:25.495Z",
+      "userId": "mpf49ljzmpk46",
+      "title": "Coffee Brew Master",
+      "description": "Brew your own coffee at home instead of visiting cafes for 5 consecutive days.",
+      "category": "Food",
+      "difficulty": "Easy",
+      "rewardXp": 120,
+      "targetDays": 5,
+      "currentProgress": 0,
+      "deadline": "2026-05-26T06:58:25.494Z",
+      "completed": false
+    }
+  ]
+}
